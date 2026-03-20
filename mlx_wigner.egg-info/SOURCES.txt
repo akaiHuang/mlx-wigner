@@ -1,0 +1,11 @@
+LICENSE
+README.md
+pyproject.toml
+mlx_wigner/__init__.py
+mlx_wigner/wigner.py
+mlx_wigner.egg-info/PKG-INFO
+mlx_wigner.egg-info/SOURCES.txt
+mlx_wigner.egg-info/dependency_links.txt
+mlx_wigner.egg-info/requires.txt
+mlx_wigner.egg-info/top_level.txt
+tests/test_wigner.py

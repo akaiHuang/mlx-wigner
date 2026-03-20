@@ -1,0 +1,44 @@
+[build-system]
+requires = ["setuptools>=68.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "mlx-wigner"
+version = "0.1.0"
+description = "GPU-accelerated Wigner 3j/6j/9j symbols via Apple MLX — the world's first GPU implementation"
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.10"
+authors = [
+    {name = "Sheng-Kai Huang", email = "akai@fawstudio.com"},
+]
+keywords = [
+    "wigner", "3j", "6j", "9j", "clebsch-gordan",
+    "angular momentum", "quantum mechanics", "gpu", "mlx",
+]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Science/Research",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Topic :: Scientific/Engineering :: Physics",
+]
+dependencies = [
+    "mlx>=0.4.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=7.0",
+    "sympy>=1.12",
+]
+benchmark = [
+    "sympy>=1.12",
+]
+
+[project.urls]
+Homepage = "https://github.com/akaiHuang/mlx-wigner"
+Issues = "https://github.com/akaiHuang/mlx-wigner/issues"
+
+[tool.setuptools.packages.find]
+include = ["mlx_wigner*"]

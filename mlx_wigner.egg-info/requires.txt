@@ -1,0 +1,8 @@
+mlx>=0.4.0
+
+[benchmark]
+sympy>=1.12
+
+[dev]
+pytest>=7.0
+sympy>=1.12
