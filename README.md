@@ -1,8 +1,6 @@
 # mlx-wigner
 
-**The world's first GPU implementation of Wigner 3j/6j/9j symbols.**
-
-Compute Wigner coupling coefficients for angular momentum on Apple Silicon GPU via [MLX](https://github.com/ml-explore/mlx). Fully vectorized — evaluate millions of symbols in a single call.
+GPU-accelerated Wigner 3j/6j/9j symbols for Apple Silicon via [MLX](https://github.com/ml-explore/mlx). Fully vectorized -- evaluate millions of symbols in a single call.
 
 ## Why
 
